@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "TempSensor") (type "KiCad") (uri "${KIPRJMOD}/TempSensor.pretty") (options "") (descr "Project-local footprints")))

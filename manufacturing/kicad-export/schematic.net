@@ -1,0 +1,783 @@
+(export
+	(version "E")
+	(design
+		(source "hardware/TemperatureSensor.kicad_sch")
+		(date "2026-12-31T14:32:09")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "MCP9808 Precision Temperature Sensor")
+				(company)
+				(rev "A")
+				(date)
+				(source "TemperatureSensor.kicad_sch")
+				(comment
+					(number "1")
+					(value "3.3 V I2C breakout | Address 0x18")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100nF")
+			(footprint "TempSensor:C_0603_Vertical")
+			(fields
+				(field
+					(name "Footprint") "TempSensor:C_0603_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TempSensor")
+				(part "Capacitor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "TemperatureSensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TemperatureSensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2a8b04ff-5ebc-50ce-887c-1b8b16c1de45")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "H1")
+			(value "M2_Mount")
+			(footprint "TempSensor:MountingHole_2.2mm")
+			(fields
+				(field
+					(name "Footprint") "TempSensor:MountingHole_2.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TempSensor")
+				(part "MountingHole")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "TemperatureSensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TemperatureSensor.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dd6152bf-e45d-5a3a-8a12-9fac386adea8")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "H2")
+			(value "M2_Mount")
+			(footprint "TempSensor:MountingHole_2.2mm")
+			(fields
+				(field
+					(name "Footprint") "TempSensor:MountingHole_2.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TempSensor")
+				(part "MountingHole")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "TemperatureSensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TemperatureSensor.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "359d3c51-7424-5450-9576-23bc0a050741")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "HOST_1x05")
+			(footprint "TempSensor:Header_1x05_P2.54")
+			(fields
+				(field
+					(name "Footprint") "TempSensor:Header_1x05_P2.54")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TempSensor")
+				(part "Header5")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "TemperatureSensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TemperatureSensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0cfa1e6f-9be7-5600-bf0e-d28288f36a2d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "4.7k")
+			(footprint "TempSensor:R_0603")
+			(fields
+				(field
+					(name "Footprint") "TempSensor:R_0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TempSensor")
+				(part "Resistor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "TemperatureSensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TemperatureSensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8a3ea322-f649-5816-9c2b-b6076ec2acb7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "4.7k")
+			(footprint "TempSensor:R_0603")
+			(fields
+				(field
+					(name "Footprint") "TempSensor:R_0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TempSensor")
+				(part "Resistor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "TemperatureSensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TemperatureSensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a47612de-6be1-50b6-9a11-0582ab50b448")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "4.7k")
+			(footprint "TempSensor:R_0603")
+			(fields
+				(field
+					(name "Footprint") "TempSensor:R_0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TempSensor")
+				(part "Resistor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "TemperatureSensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TemperatureSensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "35399466-e58a-5c2b-beba-7a7b33d7ae1a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "MCP9808-E/MS")
+			(footprint "TempSensor:MSOP-8_3x3_P0.65")
+			(datasheet "https://www.microchip.com/en-us/product/MCP9808")
+			(fields
+				(field
+					(name "Footprint") "TempSensor:MSOP-8_3x3_P0.65")
+				(field
+					(name "Datasheet") "https://www.microchip.com/en-us/product/MCP9808")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TempSensor")
+				(part "MCP9808")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "TemperatureSensor")
+			)
+			(property
+				(name "Sheetfile")
+				(value "TemperatureSensor.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c60c3bad-f9c7-5d8b-a140-2f19b3361180")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "TempSensor")
+			(part "Capacitor")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "Capacitor")
+				(field
+					(name "Footprint") "TempSensor:C_0603_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "TempSensor")
+			(part "Header5")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Header5")
+				(field
+					(name "Footprint") "TempSensor:Header_1x05_P2.54")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SDA")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "SCL")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "ALERT")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VDD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "TempSensor")
+			(part "MCP9808")
+			(docs "https://www.microchip.com/en-us/product/MCP9808")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "MCP9808")
+				(field
+					(name "Footprint") "TempSensor:MSOP-8_3x3_P0.65")
+				(field
+					(name "Datasheet") "https://www.microchip.com/en-us/product/MCP9808")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "SCL")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "ALERT")
+					(type "open_collector")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "A2")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "A1")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "A0")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "TempSensor")
+			(part "MountingHole")
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint") "TempSensor:MountingHole_2.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+		)
+		(libpart
+			(lib "TempSensor")
+			(part "Resistor")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "Resistor")
+				(field
+					(name "Footprint") "TempSensor:R_0603")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "TempSensor")
+			(uri "${KIPRJMOD}/TempSensor.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/ALERT")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "ALERT_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "ALERT_3")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "2")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "A2_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "A1_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "A0_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "3")
+			(name "/SCL")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "SCL_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "SCL_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "4")
+			(name "/SDA")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "SDA_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "SDA_1")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "/VDD")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "VDD_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "VDD_8")
+				(pintype "power_in")
+			)
+		)
+	)
+)

@@ -1,0 +1,2 @@
+PASS: 10 balanced CAD/library files; 21 electrical pad mappings agree across schematic, PCB and CSV; 6 decoder vectors pass.
+Native ERC/DRC are separate checks; physical hardware testing remains pending.

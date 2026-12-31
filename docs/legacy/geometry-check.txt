@@ -1,0 +1,5 @@
+Independent source-geometry check
+Nets: 5; pads: 23; segments: 50; vias: 6
+Minimum different-net copper/NPTH clearance: 0.224 mm (target 0.200 mm)
+PASS: all five nets connected; no modeled copper clearance or edge clearance failures.
+Not a KiCad ERC/DRC or fabrication sign-off.

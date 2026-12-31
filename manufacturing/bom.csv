@@ -1,0 +1,5 @@
+Reference,Value,Footprint,Quantity,Manufacturer part / specification
+U1,MCP9808-E/MS,MSOP-8_3x3_P0.65,1,Microchip MCP9808-E/MS
+R1 R2 R3,4.7k,R_0603,3,0603 1% 0.1W
+C1,100nF,C_0603_Vertical,1,0603 X7R >= 10V
+J1,1x05,Header_1x05_P2.54,1,2.54 mm vertical male header

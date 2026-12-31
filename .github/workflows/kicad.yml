@@ -1,0 +1,31 @@
+name: KiCad validation and export
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'hardware/**'
+      - 'scripts/kicad_export.py'
+      - '.github/workflows/kicad.yml'
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install KiCad
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends kicad
+          kicad-cli version
+      - name: Host checks
+        run: |
+          python3 scripts/check_files.py
+          python3 scripts/test_decoder.py
+      - name: ERC, DRC and export
+        run: python3 scripts/kicad_export.py
+      - name: Upload validation reports and any completed exports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kicad-validation-and-exports
+          path: manufacturing/kicad-export/
+          if-no-files-found: warn

@@ -1,0 +1,7 @@
+Reference,Value,X_mm,Y_mm,Rotation_deg,Side
+U1,MCP9808-E/MS,73,60,0,top
+J1,HOST_1x05,53,55,0,top
+R1,4.7k,60.8,55.0,0,top
+R2,4.7k,60.8,57.54,0,top
+R3,4.7k,60.8,60.08,0,top
+C1,100nF,77.8,59.825,0,top
